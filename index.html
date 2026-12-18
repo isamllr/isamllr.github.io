@@ -39,7 +39,7 @@
   .lede { font-size: 1.15em; color: var(--ink); margin-top: 1.8rem; }
   main > p + p { margin-top: 1rem; }
 
-  .journey { list-style: none; display: grid; grid-template-columns: repeat(8, 1fr); margin: 2.4rem 0 0.5rem; position: relative; font-family: var(--sans); }
+  .journey { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); margin: 2.4rem 0 0.5rem; position: relative; font-family: var(--sans); }
   .journey::before { content: ""; position: absolute; left: 4px; right: 4px; top: 5px; border-top: 1px solid var(--rule); }
   .journey li { position: relative; padding: 1.1rem 0.4rem 0 0; font-size: 0.72rem; line-height: 1.35; color: var(--muted); }
   .journey li::before { content: ""; position: absolute; top: 0; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--paper); border: 1.5px solid var(--accent); }
@@ -91,8 +91,7 @@
   <ol class="journey" aria-label="Career journey">
     <li><span class="yr">2002</span><b>Roche</b>diagnostics software</li>
     <li><span class="yr">2007</span><b>Paris &amp; Milan</b>runway and campaigns</li>
-    <li><span class="yr">2011</span><b>Univ. of Zurich</b>bioinformatics</li>
-    <li><span class="yr">2013</span><b>FHNW</b>BSc computer science</li>
+    <li><span class="yr">2011–14</span><b>Zurich</b>BSc CS &amp; bioinformatics</li>
     <li><span class="yr">2014</span><b>Microsoft</b>data &amp; IoT, CoE</li>
     <li><span class="yr">2017</span><b>Azure CAT</b>architecture reviews</li>
     <li><span class="yr">2022</span><b>Industry clouds</b>partners &amp; generative AI</li>
@@ -102,16 +101,21 @@
   <ul class="work about">
     <li><span class="lbl">Now</span><div>Senior solution engineer for data and AI at Microsoft Switzerland. I work with banks, insurers, manufacturers and retailers on copilots and AI agents, on the governed data underneath, and on turning field constraints into product engineering feedback.</div></li>
     <li><span class="lbl">Then</span><div>In industry-cloud engineering I helped software partners bring generative AI into their products. Before that came five years in Azure Partner CAT, the partner- and customer-facing part of Azure Engineering: as a solution architect for data and AI, I ran architecture reviews and saw complex deployments through to production across Europe and the US, many of them in financial services.</div></li>
-    <li><span class="lbl">Origins</span><div>I began at sixteen writing remote-service and reporting software for diagnostic instruments at Roche, spent runway seasons in Paris and Milan as an international fashion model, then studied bioinformatics at the University of Zurich (including two semesters of biology and chemistry coursework) and completed a BSc in computer science at FHNW while working in enterprise IT at Leister, an industrial manufacturer. Moving between engineering, domain specialists and executives has been the thread ever since.</div></li>
+    <li><span class="lbl">Origins</span><div>I began at sixteen writing remote-service and reporting software for diagnostic instruments at Roche, spent runway seasons in Paris and Milan as an international fashion model, then completed a BSc in computer science with bioinformatics in Zurich while working in enterprise IT at Leister, an industrial manufacturer. Moving between engineering, domain specialists and executives has been the thread ever since.</div></li>
   </ul>
 
   <h2>Selected builds</h2>
   <ul class="work">
-    <li><time>2026</time><div><strong>MyEMS.</strong> Android Bluetooth LE controller for a 10-zone EMS training wearable, verified on hardware: command caps, soft-start ramps and reconnect switch-off enforced in the session engine. Offline by design. In Google Play closed testing; open-source repository in preparation.</div></li>
     <li><time>2026</time><div><strong>Precision-health platform.</strong> Personal multi-omics research platform integrating whole-genome variants, laboratory panels and wearable streams into one longitudinal model with literature-graded evidence traceability.</div></li>
+    <li><time>2026</time><div><strong>Science-based EMS wearable controller.</strong> Reverse-engineered the original vendor app and Bluetooth LE protocol of a 10-zone EMS suit to build an advanced custom Android controller: nine stimulation programmes grounded in peer-reviewed physiology and the international WB-EMS guideline, adaptive sweat-conductivity compensation, and hardware-verified session-engine safeguards (command caps, soft-start ramps, reconnect switch-off). Offline by design, in 18 languages.</div></li>
   </ul>
 
-  <p class="trail"><b>Earlier open-source trail (2016–2020):</b> <a href="https://github.com/Azure-Samples/spark-on-aks-benchmark/commit/710d84796b8ad6abe98ae06c625d7e1103b663b7">Spark on AKS benchmark</a> (2020) · <a href="https://github.com/isamllr/impala-tpcds-kit">Impala TPC-DS benchmark kit on Azure</a> (2018) · <a href="https://github.com/KaveIO/AmbariKave-azure/commit/9ad79282e828a957a95cdd735fc6297fb17bb3cc">Azure Marketplace big-data deployment</a> (2016)</p>
+  <h2>Earlier open source</h2>
+  <ul class="work">
+    <li><time>2020</time><div><strong><a href="https://github.com/Azure-Samples/spark-on-aks-benchmark/commit/710d84796b8ad6abe98ae06c625d7e1103b663b7">Spark on AKS benchmark</a></strong> — storage-throughput and quota guidance for Microsoft’s public benchmark.</div></li>
+    <li><time>2018</time><div><strong><a href="https://github.com/isamllr/impala-tpcds-kit">Impala TPC-DS benchmark kit on Azure</a></strong> — distributed SQL benchmark kit adapted for Azure virtual machines.</div></li>
+    <li><time>2016</time><div><strong><a href="https://github.com/KaveIO/AmbariKave-azure/commit/9ad79282e828a957a95cdd735fc6297fb17bb3cc">Azure Marketplace big-data deployment</a></strong> — automated cluster deployment built for Marketplace certification.</div></li>
+  </ul>
 
   <h2>Elsewhere</h2>
   <p class="links"><a href="https://www.linkedin.com/in/isabelmueller">LinkedIn ↗</a><a href="https://github.com/isamllr">GitHub ↗</a></p>

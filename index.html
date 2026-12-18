@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Isabel Müller · AI &amp; data for regulated industries</title>
-<meta name="description" content="Solution architect for regulated industries in Zurich: AI agents on governed data, LLM evaluation, ex-Azure CAT.">
+<meta name="description" content="Data and AI architect in Zurich. I design data and AI systems for regulated industries: precise where the rules demand it, inventive where they allow it.">
 <link rel="canonical" href="https://isamllr.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Isabel Müller · AI & data for regulated industries">
-<meta property="og:description" content="Solution architect in Zurich: bringing AI into production at regulated enterprises, with governance designed in.">
+<meta property="og:description" content="I design data and AI systems for regulated industries: precise where the rules demand it, inventive where they allow it.">
 <meta property="og:url" content="https://isamllr.github.io/">
 <link rel="preload" href="fonts/NewsreaderText-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -59,7 +59,12 @@
   .work li:last-child { border-bottom: 0; }
   .work time { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); padding-top: 0.25rem; font-variant-numeric: tabular-nums; }
   .work strong { color: var(--ink); font-weight: 600; }
+  .about { margin-top: 1.6rem; }
+  .about li { grid-template-columns: 6.8rem 1fr; }
+  .about .lbl { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em; color: var(--accent); padding-top: 0.3rem; }
 
+  .trail { font-family: var(--sans); font-size: 0.82rem; line-height: 1.55; color: var(--muted); margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  .trail b { color: var(--ink); font-weight: 600; }
   .links { font-family: var(--sans); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; }
   footer { font-family: var(--sans); font-size: 0.78rem; color: var(--muted); margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 
@@ -81,38 +86,32 @@
     <p class="focus">AI &amp; data · Financial services · Manufacturing · Retail · Zurich</p>
   </header>
 
-  <p class="lede">I help regulated enterprises bring AI into production, with governance designed in from the start.</p>
-  <p>For more than a decade I’ve done this at Microsoft: in Azure CAT, the customer-facing part of Azure Engineering, helping customers in Europe and the US take new data services into production; in industry-cloud engineering with partners adopting generative AI; and since 2025 with Swiss manufacturers, retailers, banks and insurers, bringing copilots and AI agents onto governed data.</p>
-  <p>My path isn’t the usual one: a software apprenticeship at Roche, runway seasons as an international fashion model in Paris and Milan, bioinformatics and computer science in Zurich. Translating between very different worlds turned out to be the job. The bioinformatics never left: it is why I build a precision-health platform in my own time.</p>
+  <p class="lede">I design data and AI systems for regulated industries: precise where the rules demand it, inventive where they allow it.</p>
 
   <ol class="journey" aria-label="Career journey">
-    <li><span class="yr">2002</span><b>Roche</b>software apprentice</li>
+    <li><span class="yr">2002</span><b>Roche</b>diagnostics software</li>
     <li><span class="yr">2007</span><b>Paris &amp; Milan</b>runway and campaigns</li>
     <li><span class="yr">2011</span><b>Univ. of Zurich</b>bioinformatics</li>
     <li><span class="yr">2013</span><b>FHNW</b>BSc computer science</li>
-    <li><span class="yr">2014</span><b>Microsoft</b>data &amp; IoT consultant</li>
-    <li><span class="yr">2017</span><b>Azure CAT</b>complex deployments</li>
+    <li><span class="yr">2014</span><b>Microsoft</b>data &amp; IoT, CoE</li>
+    <li><span class="yr">2017</span><b>Azure CAT</b>architecture reviews</li>
     <li><span class="yr">2022</span><b>Industry clouds</b>partners &amp; generative AI</li>
-    <li><span class="yr">2025</span><b>Banks &amp; industry</b>AI on governed data</li>
+    <li><span class="yr">2025</span><b>Banks &amp; industry</b>copilots &amp; AI agents</li>
   </ol>
 
-  <h2>Now</h2>
-  <ul class="points">
-    <li>Senior Solution Engineer, Data &amp; AI at Microsoft Switzerland: copilots and AI agents on governed data for banks and insurers, and before that for manufacturers and retailers.</li>
-    <li>Building with AI agents every day, across models and tools: small apps, automation and evaluation tooling, with a person approving what ships.</li>
+  <ul class="work about">
+    <li><span class="lbl">Now</span><div>Senior solution engineer for data and AI at Microsoft Switzerland. I work with banks, insurers, manufacturers and retailers on copilots and AI agents, on the governed data underneath, and on turning field constraints into product engineering feedback.</div></li>
+    <li><span class="lbl">Then</span><div>In industry-cloud engineering I helped software partners bring generative AI into their products. Before that came five years in Azure Partner CAT, the partner- and customer-facing part of Azure Engineering: as a solution architect for data and AI, I ran architecture reviews and saw complex deployments through to production across Europe and the US, many of them in financial services.</div></li>
+    <li><span class="lbl">Origins</span><div>I began at sixteen writing remote-service and reporting software for diagnostic instruments at Roche, spent runway seasons in Paris and Milan as an international fashion model, then studied bioinformatics at the University of Zurich (including two semesters of biology and chemistry coursework) and completed a BSc in computer science at FHNW while working in enterprise IT at Leister, an industrial manufacturer. Moving between engineering, domain specialists and executives has been the thread ever since.</div></li>
   </ul>
 
-  <h2>Building now</h2>
+  <h2>Selected builds</h2>
   <ul class="work">
-    <li><time>2026</time><div><strong>Precision-health platform.</strong> Genomes, lab reports, wearables and imaging in one longitudinal view, with recommendations checked against the evidence. Personal research, not medical advice.</div></li>
+    <li><time>2026</time><div><strong>MyEMS.</strong> Android Bluetooth LE controller for a 10-zone EMS training wearable, verified on hardware: command caps, soft-start ramps and reconnect switch-off enforced in the session engine. Offline by design. In Google Play closed testing; open-source repository in preparation.</div></li>
+    <li><time>2026</time><div><strong>Precision-health platform.</strong> Personal multi-omics research platform integrating whole-genome variants, laboratory panels and wearable streams into one longitudinal model with literature-graded evidence traceability.</div></li>
   </ul>
 
-  <h2>Earlier public work</h2>
-  <ul class="work">
-    <li><time>2020</time><div><strong><a href="https://github.com/Azure-Samples/spark-on-aks-benchmark/commit/710d84796b8ad6abe98ae06c625d7e1103b663b7">Spark on AKS benchmark</a>.</strong> Storage-throughput and quota guidance for Microsoft’s public benchmark.</div></li>
-    <li><time>2017–18</time><div><strong><a href="https://github.com/isamllr/impala-tpcds-kit">TPC-DS kit for Impala on Azure</a>.</strong> A fork of Cloudera’s benchmark kit, adapted for Azure virtual machines.</div></li>
-    <li><time>2016</time><div><strong><a href="https://github.com/KaveIO/AmbariKave-azure/commit/9ad79282e828a957a95cdd735fc6297fb17bb3cc">Big-data platform on the Azure Marketplace</a>.</strong> Deployment experience for an open-source big-data platform, built for Marketplace certification.</div></li>
-  </ul>
+  <p class="trail"><b>Earlier open-source trail (2016–2020):</b> <a href="https://github.com/Azure-Samples/spark-on-aks-benchmark/commit/710d84796b8ad6abe98ae06c625d7e1103b663b7">Spark on AKS benchmark</a> (2020) · <a href="https://github.com/isamllr/impala-tpcds-kit">Impala TPC-DS benchmark kit on Azure</a> (2018) · <a href="https://github.com/KaveIO/AmbariKave-azure/commit/9ad79282e828a957a95cdd735fc6297fb17bb3cc">Azure Marketplace big-data deployment</a> (2016)</p>
 
   <h2>Elsewhere</h2>
   <p class="links"><a href="https://www.linkedin.com/in/isabelmueller">LinkedIn ↗</a><a href="https://github.com/isamllr">GitHub ↗</a></p>

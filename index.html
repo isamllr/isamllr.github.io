@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isabel Müller · AI &amp; data architect in Zurich</title>
+<meta name="description" content="I design data and AI systems for regulated industries.">
+<meta name="theme-color" content="#a3c0c7">
+<link rel="canonical" href="https://isamllr.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://isamllr.github.io/">
+<meta property="og:title" content="Isabel Müller · AI &amp; data architect in Zurich">
+<meta property="og:description" content="I design data and AI systems for regulated industries.">
+<meta property="og:image" content="https://isamllr.github.io/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Isabel Müller, AI and data architect in Zurich. I design data and AI systems for regulated industries.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Isabel Müller",
+  "url": "https://isamllr.github.io/",
+  "jobTitle": "Senior Solution Engineer, Data & AI",
+  "worksFor": { "@type": "Organization", "name": "Microsoft" },
+  "homeLocation": { "@type": "City", "name": "Zurich" },
+  "sameAs": ["https://www.linkedin.com/in/isabelmueller", "https://github.com/isamllr"]
+}
+</script>
+<style>
+  @font-face { font-family: "Hanken Grotesk"; src: url("fonts/HankenGrotesk.woff2") format("woff2"); font-weight: 300 600; font-display: swap; }
+
+  :root {
+    --glacier: #a3c0c7; --paper: #f8faf9; --ink: #14272b; --soft: #4d6164; --soft-on-glacier: #2d4448; --petrol: #1d4249;
+    --dash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='7'%3E%3Cpath d='M2.4 3.5h11' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    --dash-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='16'%3E%3Cpath d='M3.5 2.4v11' stroke='%231d4249' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E");
+    --dash-down-white: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='16'%3E%3Cpath d='M3.5 2.4v11' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    /* seven stations; the last column also carries the projects below it */
+    --stations: repeat(6, minmax(0, 1fr)) minmax(0, 2.7fr);
+    --side: clamp(1.5rem, 5.6vw, 5rem);
+    --dot: 11px; --edge: 17px;   /* dot size; distance from the line to the edge of the colour */
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  * { margin: 0; padding: 0; }
+  html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+  body { font-family: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif; font-weight: 400; font-size: 1.125rem; line-height: 1.58; overflow-x: clip; }
+  ::selection { background: var(--petrol); color: var(--paper); }
+  ul, ol { list-style: none; }
+  p { text-wrap: pretty; }
+  .nb { white-space: nowrap; }
+  h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+  a, .mail { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--petrol); text-underline-offset: 0.26em; transition: text-decoration-thickness 160ms, color 160ms; }
+  a:hover, .mail:hover { color: var(--petrol); text-decoration-thickness: 2px; }
+  .mail { font: inherit; background: none; border: 0; cursor: pointer; }
+  a:focus-visible, .mail:focus-visible { outline: 2px solid var(--petrol); outline-offset: 5px; border-radius: 1px; }
+  .page { max-width: calc(76rem + 2 * var(--side)); margin-inline: auto; padding-inline: var(--side); }
+
+  .intro { position: relative; background: var(--glacier); }
+  .intro::after { content: ""; position: absolute; inset: auto 0 calc(var(--edge) - 3.5px); height: 7px; background: var(--dash) 50% 0 repeat-x; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 2rem; padding-top: clamp(1.9rem, 7.4vh, 4.25rem); }
+  h1 { font-weight: 500; font-size: 1.375rem; line-height: 1.25; }
+  h1 + p { font-size: 1rem; line-height: 1.4; color: var(--soft-on-glacier); }
+  nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.8rem; font-size: 1.0625rem; }
+  .lede { padding: clamp(5rem, 25vh, 14.5rem) 0 clamp(4.75rem, 15vh, 8rem); font-weight: 300; font-size: min(3.6vw, 2.75rem); line-height: 1.24; letter-spacing: -0.006em; }   /* one line at any desktop width */
+
+  /* the career: years and places hang from the line */
+  .career { position: relative; display: grid; grid-template-columns: var(--stations); padding-top: 1.35rem; font-size: 0.97rem; line-height: 1.42; }
+  .career li { position: relative; padding-right: 1.1rem; }
+  .career span, .career b { display: block; }
+  .career span { color: var(--soft); text-wrap: balance; }
+  .career b { font-weight: 600; white-space: nowrap; }
+  .career li::before { content: ""; position: absolute; left: 0; top: calc(-1.35rem - var(--edge) - var(--dot) / 2); width: var(--dot); height: var(--dot); border-radius: 50%; background: #fff; transition: background 200ms; }
+  .career .now::before { background: var(--petrol); }
+  .career .now { padding-left: 2rem; }
+
+  .tracks { display: grid; grid-template-columns: var(--stations); padding-top: clamp(3.5rem, 9vh, 5.5rem); padding-bottom: clamp(4.5rem, 12vh, 7.5rem); }
+  .work { grid-column: 1 / 7; padding-right: 3.5rem; }
+  .work section { display: grid; grid-template-columns: calc((100% + 3.5rem) / 6) 1fr; }
+  .work section + section { margin-top: 2.6rem; }
+  .work h2 { font-size: inherit; line-height: inherit; }
+  .work p { max-width: 38rem; }
+
+  .own { grid-column: 7; align-self: start; padding-left: 2rem; font-size: 1.03rem; line-height: 1.5; }
+  .own h2 { font-weight: 400; font-size: 1.125rem; line-height: 1.58; color: var(--soft); }
+  .own h3 { font-size: inherit; line-height: inherit; }
+  .own li { position: relative; margin-top: 1.1rem; }
+  .own section + section { margin-top: 2.9rem; }
+  .own section + section li { margin-top: 0.8rem; }
+  .own .yr { margin-right: 0.45rem; color: var(--soft); }
+  /* from the last dot a second line leads down to the projects and ends at the last one */
+  .projects { position: relative; }
+  .projects::before { content: ""; position: absolute; left: calc(-2rem + var(--dot) / 2 - 3.5px); top: calc(-1 * var(--drop)); bottom: 0; width: 7px; background: var(--dash-down) 0 0 repeat-y; }
+  .projects li::before { content: ""; position: absolute; left: -2rem; top: calc(0.71em - var(--dot) / 2 + 1px); width: var(--dot); height: var(--dot); border-radius: 50%; background: var(--petrol); box-shadow: 0 0 0 4px var(--paper); }
+  .projects li:last-child::after { content: ""; position: absolute; left: -2.2rem; top: calc(0.71em + 8px); bottom: -2px; width: 1.4rem; background: var(--paper); }
+
+  footer { position: relative; background: var(--glacier); }
+  footer::before { content: ""; position: absolute; inset: calc(var(--edge) - 3.5px) 0 auto; height: 7px; background: var(--dash) 50% 0 repeat-x; }
+  footer .page { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.3rem 2rem; padding-block: 2.5rem 1.7rem; font-size: 1rem; }
+
+  /* pointing at a chapter darkens its dots */
+  @media (hover: hover) {
+    body:has(.t-now:hover) .career li:nth-child(7)::before, body:has(.t-then:hover) .career li:nth-child(n+4):nth-child(-n+6)::before,
+    body:has(.t-origins:hover) .career li:nth-child(-n+3)::before { background: var(--petrol); }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .intro::after { animation: across 1.7s steps(90) backwards; }
+    .career li::before { animation: appear 500ms var(--ease) backwards; animation-delay: calc(140ms + var(--i) * 190ms); }
+    .projects::before { animation: down 1s steps(40) 1.3s backwards; }
+  }
+  @keyframes across { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  @keyframes down { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+  @keyframes appear { from { transform: scale(0.3); opacity: 0; } }
+
+  @media (max-width: 1180px) {
+    :root { --stations: repeat(6, minmax(0, 1fr)) minmax(0, 2.6fr); --side: clamp(1.5rem, 4.4vw, 5rem); }
+    body { font-size: 1.06rem; }
+    .career { font-size: 0.88rem; }
+    .work { padding-right: 2.25rem; }
+    .work section { grid-template-columns: calc((100% + 2.25rem) / 6) 1fr; }
+  }
+
+  /* phones and tablets: the line runs down, latest first, then along the lower edge */
+  @media (max-width: 1020px) {
+    :root { --side: clamp(1.5rem, 5.6vw, 5rem); }
+    body { font-size: 1.09rem; }
+    .lede { padding: 3.75rem 0 3.5rem; font-size: clamp(1.7rem, 1.05rem + 2.6vw, 2.6rem); text-wrap: balance; }
+    .intro::after { display: none; }
+    .career { display: flex; flex-direction: column-reverse; max-width: none; padding-block: 0 4.25rem; font-size: 1rem; background: var(--glacier); }
+    .career::before { content: ""; position: absolute; left: calc(var(--side) + var(--dot) / 2 - 3.5px); top: 0.8em; bottom: calc(var(--edge) + 1px); width: 7px; background: var(--dash-down-white) 0 0 repeat-y; }
+    .career::after { content: ""; position: absolute; left: calc(var(--side) + var(--dot) / 2); right: 0; bottom: calc(var(--edge) - 3.5px); height: 7px; background: var(--dash) 0 0 repeat-x; }
+    .career li, .career .now { display: grid; grid-template-columns: 3.4rem 1fr; align-items: baseline; padding: 0 0 1rem 2rem; }
+    .career li:first-child { padding-bottom: 0; }
+    .career span { color: var(--soft-on-glacier); }
+    .career li span:last-child { grid-column: 2; }
+    .career li::before { top: calc(0.67em - var(--dot) / 2 + 1px); animation-delay: calc(140ms + (6 - var(--i)) * 190ms); }
+    .tracks { display: block; padding-block: 4rem 5rem; }
+    .work { padding-right: 0; }
+    .work section { display: block; }
+    .work section + section { margin-top: 2.25rem; }
+    .work h2 { margin-bottom: 0.2rem; }
+    .own { margin-top: 3.75rem; font-size: inherit; }
+    .projects::before { top: 3.4rem; }
+    @media (prefers-reduced-motion: no-preference) {
+      .career::before { animation: down 1.5s steps(40) backwards; }
+      .career::after { animation: across 700ms steps(24) 1.5s backwards; }
+    }
+  }
+  @media (max-width: 480px) { header { flex-wrap: wrap; gap: 1.2rem 2rem; } }
+</style>
+</head>
+<body>
+<div class="intro">
+  <div class="page">
+    <header>
+      <div>
+        <h1>Isabel Müller</h1>
+        <p>AI &amp; data architect, Zurich</p>
+      </div>
+      <nav aria-label="Contact and profiles"><button class="mail" type="button">Email</button><a href="https://github.com/isamllr">GitHub</a><a href="https://www.linkedin.com/in/isabelmueller">LinkedIn</a></nav>
+    </header>
+    <p class="lede">I design data and AI systems for regulated industries.</p>
+  </div>
+</div>
+
+<ol class="career page" aria-label="Career">
+  <li style="--i:0"><span>2002</span><b>Roche</b><span>software for diagnostics</span></li>
+  <li style="--i:1"><span>2007</span><b>Paris &amp; Milan</b><span>runway and campaigns</span></li>
+  <li style="--i:2"><span>2011</span><b>Zurich</b><span>computer science</span></li>
+  <li style="--i:3"><span>2014</span><b>Microsoft</b><span>consulting, data and IoT</span></li>
+  <li style="--i:4"><span>2017</span><b>Azure CAT</b><span>architecture, new services</span></li>
+  <li style="--i:5"><span>2022</span><b>Industry clouds</b><span>partners, generative AI</span></li>
+  <li style="--i:6" class="now"><span>2025</span><b>Swiss banks &amp; industry</b><span>AI agents on governed data</span></li>
+</ol>
+
+<main class="tracks page">
+  <div class="work">
+    <section class="t-now">
+      <h2>Now</h2>
+      <div><p>I’ve worked at Microsoft for more than ten years, today as a senior solution engineer for data and AI in Switzerland. I help banks and insurers with data platforms, copilots and AI agents, and I’ve done the same for manufacturers, retailers and <span class="nb">life-sciences</span> companies.</p></div>
+    </section>
+    <section class="t-then">
+      <h2>Then</h2>
+      <div><p>I joined Microsoft as a consultant in 2014. In 2017 I moved to Azure CAT, the Customer Advisory Team, which is the part of Azure Engineering that works directly with customers and partners. I did architecture reviews and helped customers in Europe and the US take new data services into production. Later I worked with software partners on industry clouds and generative AI.</p></div>
+    </section>
+    <section class="t-origins">
+      <h2>Before that</h2>
+      <div><p>I started at Roche at sixteen as an IT apprentice and later worked on software for diagnostic instruments. After that I was a runway model in Paris and Milan, and then I went back for computer science and bioinformatics in Zurich.</p></div>
+    </section>
+  </div>
+
+  <div class="own">
+    <section class="projects">
+      <h2>Personal projects</h2>
+      <ul>
+        <li><h3>Precision-health platform</h3><p>Keeps my genome, lab results, wearable data and scans in one place.</p></li>
+        <li><h3>EMS controller</h3><p>An Android app for electrical muscle stimulation.</p></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Earlier open-source work</h2>
+      <ol>
+        <li><span class="yr">2020</span><a href="https://github.com/Azure-Samples/spark-on-aks-benchmark/commit/710d84796b8ad6abe98ae06c625d7e1103b663b7">Spark on AKS benchmark</a><p>A note on storage limits in Microsoft’s public benchmark.</p></li>
+        <li><span class="yr">2018</span>Impala TPC-DS kit<p>My fork of Cloudera’s distributed SQL benchmark, adapted for Azure.</p></li>
+        <li><span class="yr">2016</span>Azure Marketplace cluster<p>The setup form for an open-source <span class="nb">big-data</span> platform.</p></li>
+      </ol>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="page"><p>The best way to reach me is by email: <button class="mail" type="button">show address</button><noscript> (needs JavaScript)</noscript></p><p>Views are my own.</p></div>
+</footer>
+<script>
+  // the line to the projects starts at the last dot, wherever that is
+  const projects = document.querySelector(".projects"), now = document.querySelector(".career .now");
+  const drop = () => projects.style.setProperty("--drop", projects.getBoundingClientRect().top - now.getBoundingClientRect().top + 33 + "px");
+  drop(); addEventListener("resize", drop); document.fonts.ready.then(drop);
+
+  // the address is put together on click, so harvesters don't find it in the source
+  const address = () => [..."lvdeho1pxhoohuCjpdlo1frp"].map(c => String.fromCharCode(c.charCodeAt() - 3)).join("");
+  document.querySelectorAll(".mail").forEach(button => button.addEventListener("click", () => {
+    const link = document.createElement("a");
+    link.href = "mailto:" + address();
+    link.textContent = address();
+    button.replaceWith(link);
+    link.focus();
+  }));
+</script>
+</body>
+</html>
